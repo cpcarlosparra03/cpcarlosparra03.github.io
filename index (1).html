@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Carlos Parra — marketing, consumer insights and applied anthropology. Selected research and professional work.">
+<title>Carlos Parra | Marketing &amp; Applied Anthropology</title>
+<style>
+:root {
+  --paper:#f7f6f2; --ink:#191919; --red:#d62924;
+  --line:#d9d7d0; --muted:#575750; --pad:clamp(20px,4vw,64px);
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {margin:0;background:#e8e6e0;color:var(--ink);font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.45}
+a {color:inherit;text-underline-offset:4px}
+a:focus-visible,summary:focus-visible {outline:3px solid #111;outline-offset:5px}
+.wrapper {max-width:1500px;margin:auto;background:var(--paper);min-height:100vh;border-inline:1px solid var(--line)}
+header {display:flex;justify-content:space-between;align-items:center;gap:24px;padding:18px var(--pad);border-bottom:1px solid var(--line)}
+.brand {font-size:16px;font-weight:700;text-decoration:none;letter-spacing:-.04em}
+nav {display:flex;gap:clamp(16px,3vw,44px);font-size:14px;font-weight:600}
+nav a {text-decoration:none}
+nav a:hover {color:var(--red)}
+.hero {position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));min-height:clamp(420px,62vw,670px);background-image:linear-gradient(to right,var(--line) 1px,transparent 1px),linear-gradient(to bottom,var(--line) 1px,transparent 1px);background-size:calc(100% / 12) 72px;padding-top:44px}
+.hero-label {grid-column:1/13;align-self:start;padding-inline:var(--pad);font-size:14px;font-weight:600}
+.hero h1 {grid-column:1/13;align-self:center;font-size:clamp(60px,11vw,160px);font-weight:700;line-height:.88;letter-spacing:-.025em;margin:24px 0 40px;padding-inline:var(--pad);overflow-wrap:anywhere}
+.hero h1 span {display:block}
+.hero-bottom {grid-column:1/13;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-self:end;border-top:1px solid var(--line);background:var(--paper)}
+.intro {grid-column:1/9;padding:28px var(--pad) 34px;border-right:1px solid var(--line)}
+.intro p {font-size:clamp(20px,2.5vw,34px);line-height:1.15;letter-spacing:-.035em;margin:0;max-width:700px}
+.location {grid-column:9/13;display:flex;flex-direction:column;justify-content:space-between;padding:28px clamp(15px,2vw,30px);font-size:14px;background:var(--red);color:#fff}
+.location a {font-weight:700;text-decoration:none;align-self:start;border-bottom:1px solid}
+section {scroll-margin-top:20px;border-top:1px solid var(--line)}
+.section-head {padding:25px var(--pad);display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.section-head h2 {margin:0;font-size:clamp(26px,4vw,48px);line-height:1;letter-spacing:-.065em}
+.section-head p {margin:0;font-size:14px;color:var(--muted)}
+.projects {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.project {min-width:0;border-bottom:1px solid var(--line);padding:clamp(24px,4vw,50px) var(--pad)}
+.project:nth-child(odd) {border-right:1px solid var(--line)}
+.project-tag {color:var(--red);font-weight:700;font-size:13px;margin:0 0 36px}
+.project h3 {margin:0 0 12px;font-size:clamp(30px,4vw,54px);line-height:.99;letter-spacing:-.055em}
+.project p {max-width:48ch;margin:0 0 24px}
+details {border-top:1px solid var(--line);padding-top:15px}
+summary {cursor:pointer;font-weight:700;font-size:14px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker {display:none}
+summary::after {content:"+";color:var(--red);font-size:22px;line-height:1}
+details[open] summary::after {content:"−"}
+details p {margin:16px 0 0!important;color:var(--muted)}
+.about {display:grid;grid-template-columns:repeat(12,minmax(0,1fr));min-height:300px}
+.about .about-main {grid-column:1/9;padding:var(--pad);border-right:1px solid var(--line)}
+.about-main h2 {margin:0 0 24px;line-height:1;font-size:clamp(35px,5vw,70px);letter-spacing:-.065em}
+.about-main p {max-width:54ch;font-size:clamp(18px,2vw,25px);letter-spacing:-.025em;margin:0}
+.about .about-side {grid-column:9/13;padding:var(--pad) clamp(18px,2.5vw,32px);display:flex;flex-direction:column;gap:30px}
+.about-side h3 {margin:0 0 9px;font-size:14px;color:var(--muted);font-weight:500}
+.about-side p {margin:0;line-height:1.35;font-weight:600}
+footer {display:flex;justify-content:space-between;align-items:center;padding:24px var(--pad);color:#fff;background:#1d1d1b;gap:20px;font-size:14px}
+footer a {color:white}
+@media(max-width:640px) {
+ header {flex-wrap:wrap;gap:12px}
+ nav {gap:22px}
+ .hero {grid-template-columns:repeat(6,minmax(0,1fr));background-size:calc(100% / 6) 60px;min-height:440px;padding-top:28px}
+ .hero h1,.hero-label,.hero-bottom {grid-column:1/7}
+ .hero h1 {font-size:clamp(54px,13vw,84px)}
+ .intro,.location {grid-column:1/13;border-right:0}
+ .location {gap:20px}
+ .section-head {align-items:flex-start;flex-direction:column}
+ .projects {grid-template-columns:1fr}
+ .project:nth-child(odd) {border-right:0}
+ .project-tag {margin-bottom:22px}
+ .about .about-main,.about .about-side {grid-column:1/13;border-right:0}
+ .about .about-side {border-top:1px solid var(--line)}
+}
+@media(prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrapper">
+<header id="top">
+  <a class="brand" href="#top">Carlos Parra</a>
+  <nav aria-label="Main navigation">
+    <a href="#work">Work</a><a href="#about">About</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" aria-labelledby="name">
+    <div class="hero-label">Marketing &amp; Applied Anthropology</div>
+    <h1 id="name"><span>Carlos</span><span>Parra.</span></h1>
+    <div class="hero-bottom">
+      <div class="intro"><p>Understanding people, culture and markets through research and strategy.</p></div>
+      <div class="location"><div>Based in Southern California<br>English / Español</div><a href="#work">Explore my work ↓</a></div>
+    </div>
+  </section>
+  <section id="work" aria-labelledby="work-title">
+    <div class="section-head"><h2 id="work-title">Selected work</h2><p>Professional experience &amp; academic research</p></div>
+    <div class="projects">
+      <article class="project">
+        <p class="project-tag">OCTA · Marketing &amp; Customer Engagement</p>
+        <h3>Wave fare transition</h3>
+        <p>Supporting youth fare program communications and coordinating with Orange County school districts during the transition to Wave.</p>
+        <details><summary>Project overview</summary><p>Work focused on stakeholder communication, tracking unused fare cards and coordinating recovery logistics across 29 school districts.</p></details>
+      </article>
+      <article class="project">
+        <p class="project-tag">OCTA · Community outreach</p>
+        <h3>Youth Ride Free</h3>
+        <p>Community engagement and outreach to introduce families and students to public transit programs.</p>
+        <details><summary>Project overview</summary><p>Contributed to planning and coordination for a Santa Ana Unified School District open house, including communication and event logistics.</p></details>
+      </article>
+      <article class="project">
+        <p class="project-tag">Academic research · Consumer insights</p>
+        <h3>Multicultural brand strategy</h3>
+        <p>Exploring consumer segmentation and cultural considerations in the ready-to-drink tequila market.</p>
+        <details><summary>Project overview</summary><p>Used MRI-Simmons to examine audience characteristics and inform multicultural marketing strategy.</p></details>
+      </article>
+      <article class="project">
+        <p class="project-tag">Academic research · Geographic analysis</p>
+        <h3>Comparing markets</h3>
+        <p>A comparative exploration of Buffalo and New Orleans through demographics and market segmentation.</p>
+        <details><summary>Project overview</summary><p>Applied ArcGIS Business Analyst and Tapestry segmentation to examine differences between the two markets.</p></details>
+      </article>
+    </div>
+  </section>
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="about-main">
+      <h2 id="about-title">About me.</h2>
+      <p>I'm a cultural anthropology student at California State University, Fullerton, with a minor in global marketing and experience in marketing and customer engagement. I'm interested in how an understanding of people and culture can inform research, consumer insights and marketing decisions.</p>
+    </div>
+    <aside class="about-side">
+      <div><h3>Currently</h3><p>Marketing &amp; Customer Engagement Intern<br>Orange County Transportation Authority</p></div>
+      <div><h3>Areas of interest</h3><p>Consumer insights<br>Market research<br>Multicultural marketing<br>Applied anthropology</p></div>
+    </aside>
+  </section>
+</main>
+<footer><span>Carlos Parra</span><a href="#top">Back to top ↑</a></footer>
+</div>
+</body>
+</html>
